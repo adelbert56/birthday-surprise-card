@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5eadb">
+  <meta name="description" content="寫下祝福，分享一張每次拆開都有新驚喜的生日卡片。">
+  <title>生日驚喜卡</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="cards.json.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h1>生日驚喜卡</h1>
+      <p class="intro">寫下祝福，送出一張每次拆開都可能不一樣的卡片。</p>
+    </header>
+
+    <section id="composer" class="paper composer" aria-labelledby="composer-title">
+      <div class="section-heading">
+        <span class="step">01</span>
+        <div><h2 id="composer-title">寫一張卡片</h2><p>卡片款式、慶生道具和反轉會在開卡時隨機抽出。</p></div>
+      </div>
+      <form id="card-form">
+        <label for="recipient">送給誰 <span>選填</span></label>
+        <input id="recipient" name="recipient" maxlength="18" autocomplete="off" placeholder="例如：小安">
+        <label for="sender">署名 <span>選填</span></label>
+        <input id="sender" name="sender" maxlength="24" autocomplete="off" placeholder="例如：你的朋友">
+        <label for="wish">生日祝福 <span>選填</span></label>
+        <textarea id="wish" name="wish" maxlength="54" rows="3" placeholder="寫一句想對壽星說的話"></textarea>
+        <button class="button primary" type="submit">產生分享連結</button>
+      </form>
+      <div id="share-result" class="share-result" hidden>
+        <label for="share-link">分享這個連結</label>
+        <div class="link-row"><input id="share-link" readonly><button id="copy-link" class="button secondary" type="button">複製連結</button></div>
+        <p id="copy-status" class="status" role="status" aria-live="polite"></p>
+        <p class="privacy-note">祝福文字只放在連結片段中，不會送到 GitHub。頁面不會上傳照片。</p>
+      </div>
+    </section>
+
+    <section id="greeting" class="greeting" aria-labelledby="greeting-title" hidden>
+      <div class="paper greeting-paper">
+        <p class="eyebrow" id="card-kicker">A SURPRISE IS WAITING</p>
+        <div id="cover-art" class="cover-art" aria-hidden="true"></div>
+        <p id="recipient-line" class="recipient-line"></p>
+        <h2 id="greeting-title">有一份生日驚喜等你拆開</h2>
+        <p id="card-lead" class="card-lead"></p>
+        <button id="open-card" class="button primary" type="button">拆開生日卡</button>
+        <div id="reveal" class="reveal" aria-live="polite" hidden>
+          <p class="reveal-label">今天抽到的驚喜</p>
+          <img id="gift-image" class="gift-image" alt="" hidden>
+          <p id="prop-line" class="prop-line"></p>
+          <h3 id="twist-title"></h3>
+          <p id="twist-line" class="twist-line"></p>
+          <p id="wish-line" class="wish-line"></p>
+          <p id="sender-line" class="sender-line"></p>
+          <div class="reveal-actions">
+            <button id="again" class="button secondary" type="button">再拆一次</button>
+            <button id="share-card" class="button text-button" type="button">分享卡片</button>
+          </div>
+          <p id="share-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <p class="random-note">每次開啟或重新拆卡，都會重新抽出卡片、慶生道具與反轉。</p>
+    </section>
+    <footer>祝每一歲，都有一點意想不到的快樂。</footer>
+  </main>
+</body>
+</html>

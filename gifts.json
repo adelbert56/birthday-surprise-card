@@ -1,0 +1,114 @@
+[
+  {
+    "key": "earbuds",
+    "name": "無線耳機",
+    "line": "把喜歡的歌，留給今天的自己",
+    "kind": "regular",
+    "edition": "men",
+    "image": "gift-earbuds.png"
+  },
+  {
+    "key": "powerbank",
+    "name": "磁吸行動電源",
+    "line": "新的一歲，隨時都有電",
+    "kind": "regular",
+    "edition": "men",
+    "image": "gift-powerbank.png"
+  },
+  {
+    "key": "controller",
+    "name": "無線遊戲手把",
+    "line": "今天開一局，生日你當主角",
+    "kind": "regular",
+    "edition": "men",
+    "image": "gift-controller.png"
+  },
+  {
+    "key": "smartwatch",
+    "name": "智慧手錶",
+    "line": "把時間留給想做的事",
+    "kind": "regular",
+    "edition": "men",
+    "image": "gift-smartwatch.png"
+  },
+  {
+    "key": "teeth",
+    "name": "發條假牙一副",
+    "line": "連假牙都來幫你唱生日快樂",
+    "kind": "prank",
+    "edition": "men",
+    "image": "gift-teeth.png"
+  },
+  {
+    "key": "noodles",
+    "name": "生日泡麵一杯",
+    "line": "禮輕情意重，熱水請自備",
+    "kind": "prank",
+    "edition": "men",
+    "image": "gift-noodles.png"
+  },
+  {
+    "key": "drumstick",
+    "name": "巨型雞腿抱枕",
+    "line": "雞腿抱回家，嘴饞記得去買真的",
+    "kind": "prank",
+    "edition": "men",
+    "image": "gift-drumstick.png"
+  },
+  {
+    "key": "makeup",
+    "name": "腮紅與唇釉組",
+    "line": "今天挑一個自己喜歡的顏色",
+    "kind": "regular",
+    "edition": "women",
+    "image": "gift-makeup.png"
+  },
+  {
+    "key": "minibag",
+    "name": "迷你肩背包",
+    "line": "背上喜歡的包，去想去的地方",
+    "kind": "regular",
+    "edition": "women",
+    "image": "gift-minibag.png"
+  },
+  {
+    "key": "perfume",
+    "name": "隨身香水",
+    "line": "把喜歡的香氣帶在身邊",
+    "kind": "regular",
+    "edition": "women",
+    "image": "gift-perfume.png"
+  },
+  {
+    "key": "styler",
+    "name": "無線迷你離子夾",
+    "line": "出門前，留一點時間給自己",
+    "kind": "regular",
+    "edition": "women",
+    "image": "gift-styler.png"
+  },
+  {
+    "key": "duck",
+    "name": "派對鴨一隻",
+    "line": "牠負責可愛，你負責快樂",
+    "kind": "prank",
+    "edition": "women",
+    "image": "gift-duck.png"
+  },
+  {
+    "key": "toast",
+    "name": "吐司塔一座",
+    "line": "祝你每一年都升級成厚片",
+    "kind": "prank",
+    "edition": "women",
+    "image": "gift-toast.png"
+  },
+  {
+    "key": "sushisocks",
+    "name": "握壽司襪禮盒",
+    "line": "看起來能吃，其實是給腳穿的",
+    "kind": "prank",
+    "edition": "women",
+    "image": "gift-sushisocks.png"
+  }
+]
